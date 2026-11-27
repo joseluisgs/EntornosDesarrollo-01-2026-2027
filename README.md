@@ -26,7 +26,7 @@ UD1.  Desarrollo de Software. 1DAW. Curso 2026-2027
 
 ## Presentaciones
 
-- Presentación PDF ([tema claro](presentaciones/ud01-desarrollo-software-claro.pdf), [tema oscuro](presentaciones/ud01-desarrollo-software-oscuro.pdf))
+- Presentación PDF ([tema claro](presentaciones/UD01-claro.pdf), [tema oscuro](presentaciones/UD01-oscuro.pdf))
 
 ## Resultados de Aprendizaje y Criterios de Evaluación
 

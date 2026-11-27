@@ -40,6 +40,7 @@ dist/
 # Agentes (configuración, nunca se sube)
 AGENTS.md
 AUDITORIA.md
+PROMPT-SLIDEV.md
 TestResults/
 
 # Contenido multimedia y docs (no subir a git)
